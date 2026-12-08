@@ -49,6 +49,7 @@ void distanceTransformTwoScans(struct Image2D *img,
   /* second scan */
   int DIM = img->dimY;
   if (img->dimX<img->dimY) DIM = img->dimX;
+  DIM++;
   *dist_pixels = (struct PixelList*) malloc(DIM*sizeof(struct PixelList));
   for (int i=0; i<DIM; i++) PixelList_init(&(*dist_pixels)[i]);
   for (int y=img->dimY-1; y>=0; y--)
