@@ -28,7 +28,7 @@ void distanceTransformTwoScans(struct Image2D *img,
   int min_distance, d;
   int DIM = img->dimY;
   if (img->dimX<img->dimY) DIM = img->dimX;
-  DIM = (DIM+1)/2;
+  DIM = 1 + (DIM+1)/2;
   
   /* first scan */
   for (int y=0; y<img->dimY; y++)
